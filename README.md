@@ -1,0 +1,2 @@
+# Organisational-Asset-Control-System-OACS-for-ZNBC.
+Full-stack web application for ZNBC that tracks, approves, issues, maintains and audits IT and operational assets. Features asset inventory, request and approval workflows, ICT condition assessments, issuance and returns with custody history, preventative maintenance reminders, role-based access, notifications, audit logs and exportable reports.
