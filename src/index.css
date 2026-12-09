@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* ZNBC Logo Blue Scale (#00529B) */
+  --color-blue-50: #eff6fc;
+  --color-blue-100: #dcebf8;
+  --color-blue-200: #b8d7f0;
+  --color-blue-300: #85bae4;
+  --color-blue-400: #4c96d4;
+  --color-blue-500: #0066be;
+  --color-blue-600: #00529b;
+  --color-blue-700: #00427d;
+  --color-blue-800: #003363;
+  --color-blue-900: #00274d;
+  --color-blue-950: #001a35;
+
+  /* ZNBC Logo Green Accents (#109040) */
+  --color-green-50: #eefaf2;
+  --color-green-100: #d5f2df;
+  --color-green-500: #16a34a;
+  --color-green-600: #109040;
+  --color-green-700: #0d7534;
+  --color-green-800: #0a5c29;
+
+  /* ZNBC Logo Crimson Red Accents (#C8102E) */
+  --color-red-50: #fdf1f3;
+  --color-red-100: #fbe0e4;
+  --color-red-500: #dc1f3d;
+  --color-red-600: #c8102e;
+  --color-red-700: #a50c25;
+  --color-red-800: #860a1f;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 45% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 45% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 45% 10%;
+    --primary: 208 100% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 208 45% 95%;
+    --secondary-foreground: 208 100% 20%;
+    --muted: 210 35% 96%;
+    --muted-foreground: 215 16% 45%;
+    --accent: 142 80% 31%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 350 85% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 28% 90%;
+    --input: 210 28% 90%;
+    --ring: 208 100% 30%;
+    --radius: 0.5rem;
+    --success: 142 80% 31%;
+    --warning: 38 92% 50%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Border color utility */
+.border-border {
+  border-color: hsl(var(--border));
+}
+
+.bg-background {
+  background-color: hsl(var(--background));
+}
+
+.text-foreground {
+  color: hsl(var(--foreground));
+}
